@@ -70,12 +70,12 @@ html {
 .logo {
     position: absolute;
     left: 12px;
-    width: 141px;
+    width: 63px;
     height: 63px;
     margin-top: 18px;
 }
 
 .logo img {
-    width: 63px;
-    height: 63px;
+    width: clamp(40px, 5vw, 63px);
+    height: auto;
 }
