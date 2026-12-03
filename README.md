@@ -1,4 +1,4 @@
-# ANIMO-CUP
+# ANIMO-CUP 2027
 The Official ASJ ANIMO CUP S.Y. 2026-2027 website. To be developed and designed by The Lassalian Rheims Web Dev Team. This website will contain crucial information regarding the results of S.Y. 2026-2027 SportsFest
 ## PAST VERSION OF ANIMO CUP WEBSITE: https://sites.google.com/rheims.net/sportsfest2026?usp=sharing
 It was made using Google Sites, a website builder
