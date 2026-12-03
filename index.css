@@ -76,6 +76,6 @@ html {
 }
 
 .logo img {
-    width: clamp(40px, 5vw, 63px);
+    width: clamp(60px, 10vw, 63px);
     height: auto;
 }
