@@ -173,3 +173,23 @@ body {
         top: 79px;
     }
 }
+
+.table-tennis {
+    position: absolute;
+    top: 437px;
+    left: 0;
+    z-index: 0;
+    line-height: 0;
+}
+
+.table-tennis img {
+    display: block;
+    width: clamp(96px, 18vw, 150px);
+    height: auto;
+}
+
+@media (max-width: 872px) {
+    .table-tennis {
+        top: 437px;
+    }
+}
