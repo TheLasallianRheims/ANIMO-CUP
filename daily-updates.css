@@ -92,6 +92,8 @@ body {
 }
 
 .page-title {
+    position: relative;
+    z-index: 2;
     font-family: Changa One;
     font-weight: 400;
     font-size: clamp(80px, 5.5vw, 170px);
@@ -102,6 +104,8 @@ body {
 }
 
 .subtitle {
+    position: relative;
+    z-index: 2;
     font-family: Changa One;
     font-weight: 200;
     font-size: clamp(40px, 2.5vw, 40px);
@@ -112,7 +116,7 @@ body {
 
 .upper-left-shape {
     position: absolute;
-    top: 98px;
+    top: 97px;
     left: 0;
     z-index: 1;
     line-height: 0;
@@ -126,14 +130,14 @@ body {
 
 @media (max-width: 872px) {
     .upper-left-shape {
-        top: 80px;
+        top: 79px;
     }
 }
 
 .upper-right-shape {
     position: absolute;
-    top: 98px;
-    right: 0;
+    top: 97px;
+    right: -1.2px;
     z-index: 1;
     line-height: 0;
 }
@@ -146,6 +150,26 @@ body {
 
 @media (max-width: 872px) {
     .upper-right-shape {
-        top: 80px;
+        top: 79px;
+    }
+}
+
+.volleyball {
+    position: absolute;
+    top: 97px;
+    right: 0;
+    z-index: 0;
+    line-height: 0;
+}
+
+.volleyball img {
+    display: block;
+    width: clamp(96px, 18vw, 221px);
+    height: auto;
+}
+
+@media (max-width: 872px) {
+    .volleyball {
+        top: 79px;
     }
 }
