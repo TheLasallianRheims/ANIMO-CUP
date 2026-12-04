@@ -6,7 +6,7 @@ It was made using Google Sites, a website builder
 Tech Stack To Be Used:
 HTML / CSS / JavaScript
 Figma
-Hosted on GitHub Pages (deployed @ https://thelasallianrheims.github.io/ANIMO-CUP-2026-2027/)
+Hosted on GitHub Pages (deployed @ https://thelasallianrheims.github.io/ANIMO-CUP-2027/)
 
 Expectations:
 - Finish the project 3 weeks before SportsFest
