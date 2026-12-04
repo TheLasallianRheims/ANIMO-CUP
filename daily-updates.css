@@ -1,6 +1,8 @@
 :root {
     --navbar-color: #01512C;
     --navbar-text: #FFFFFF;
+    --page-title-color: #079447;
+    --sub-title-color: #01512C;
 }
 
 html {
@@ -70,12 +72,31 @@ html {
 .logo {
     position: absolute;
     left: 12px;
-    width: 141px;
+    width: 63px;
     height: 63px;
     margin-top: 18px;
 }
 
 .logo img {
-    width: 63px;
-    height: 63px;
+    width: clamp(60px, 10vw, 63px);
+    height: auto;
+}
+
+.page-title {
+    font-family: Changa One;
+    font-weight: 400;
+    font-size: clamp(80px, 5.5vw, 170px);
+    text-align: center;
+    margin-top: 180px;
+    margin-bottom: 0;
+    color: var(--page-title-color);
+}
+
+.subtitle {
+    font-family: Changa One;
+    font-weight: 200;
+    font-size: clamp(40px, 2.5vw, 40px);
+    text-align: center;
+    margin-top: 10px;
+    color: var(--sub-title-color);
 }
