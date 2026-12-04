@@ -11,12 +11,21 @@ html {
     padding: 0;
 }
 
+body {
+    margin: 0;
+}
+
 .home {
     width: 100%;
     height: 100svh;
     overflow: visible;
     position: relative;
     margin: auto; 
+}
+
+.hero-section {
+    position: relative;
+    display: flow-root;
 }
 
 .navbar {
@@ -101,6 +110,42 @@ html {
     color: var(--sub-title-color);
 }
 
-.upper-left-shape{
-    
+.upper-left-shape {
+    position: absolute;
+    top: 98px;
+    left: 0;
+    z-index: 1;
+    line-height: 0;
+}
+
+.upper-left-shape img {
+    display: block;
+    width: 94px;
+    height: 83px;
+}
+
+@media (max-width: 872px) {
+    .upper-left-shape {
+        top: 80px;
+    }
+}
+
+.upper-right-shape {
+    position: absolute;
+    top: 98px;
+    right: 0;
+    z-index: 1;
+    line-height: 0;
+}
+
+.upper-right-shape img {
+    display: block;
+    width: 94px;
+    height: 83px;
+}
+
+@media (max-width: 872px) {
+    .upper-right-shape {
+        top: 80px;
+    }
 }
