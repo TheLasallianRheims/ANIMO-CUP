@@ -7,6 +7,20 @@ html {
     scroll-behavior: smooth;
     margin: 0;
     padding: 0;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+body {
+    margin: 0;
+    overflow-x: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+    display: none;
 }
 
 .home {
@@ -15,6 +29,11 @@ html {
     overflow: visible;
     position: relative;
     margin: auto; 
+}
+
+.hero-section {
+    position: relative;
+    display: flow-root;
 }
 
 .navbar {
